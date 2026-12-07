@@ -27,6 +27,8 @@ export default defineConfig({
         SocialIcons: './src/components/HeaderLinks.astro',
       },
       lastUpdated: false,
+      // The site's own 404 (src/pages/404.astro) serves every path, docs included.
+      disable404Route: true,
       // Starlight already adds canonical, og:title/description/type/url and the twitter card.
       head: [
         { tag: 'meta', attrs: { property: 'og:image', content: 'https://arkhestra.com/og-docs.png' } },
