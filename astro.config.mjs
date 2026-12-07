@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
+import starlightLlmsTxt from 'starlight-llms-txt';
 
 /** @param {string} label @param {string} slug */
 const s = (label, slug) => ({ label, slug });
@@ -14,7 +15,12 @@ export default defineConfig({
   integrations: [
     starlight({
       // Fails the build on broken links inside the docs. Site pages outside Starlight are allowed.
-      plugins: [starlightLinksValidator({ exclude: ['/', '/#contact', '/blog/', '/brand/**'] })],
+      plugins: [
+        starlightLinksValidator({ exclude: ['/', '/#contact', '/blog/', '/brand/**'] }),
+        // /llms.txt, /llms-full.txt and /llms-small.txt from the docs.
+        starlightLlmsTxt({ projectName: 'Arkhestra' }),
+      ],
+      description: 'Web3 social trading, tickets and launchpad.',
       title: 'Arkhestra Docs',
       logo: { src: './src/assets/logo.svg', alt: 'Arkhestra' },
       favicon: '/favicon.svg',
