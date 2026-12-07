@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Source of public/og.png and public/og-docs.png (1200×630). Open as og.html or og.html#docs.
+     Render: node scripts/og/render.mjs (needs Playwright, run from a scratch folder; see the script). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:400;src:url(../../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:600;src:url(../../node_modules/@fontsource/schibsted-grotesk/files/schibsted-grotesk-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Martian Mono";font-weight:400;src:url(../../node_modules/@fontsource/martian-mono/files/martian-mono-latin-400-normal.woff2) format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;background:#000;overflow:hidden}
+body{position:relative;color:#fff;font-family:"Schibsted Grotesk",sans-serif}
+#sky{position:absolute;inset:0}
+.txt{position:absolute;left:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:660px}
+.lockup{display:flex;align-items:center;gap:16px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:44px}
+.lockup svg{color:#39FF6A}
+.tag{font-family:"Martian Mono",monospace;font-size:18px;color:#A3A3A3;border:1px solid #262626;border-radius:999px;padding:4px 14px;margin-left:6px;display:none}
+.docs .tag{display:inline-block}
+h1{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:112px;line-height:.9;letter-spacing:-.015em;margin:44px 0 26px}
+p{font-size:28px;line-height:1.35;color:#A3A3A3;max-width:600px}
+p b{color:#fff;font-weight:600}
+</style>
+</head>
+<body>
+<svg id="sky" viewBox="0 0 1200 630" aria-hidden="true">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#39FF6A" stop-opacity=".55"/><stop offset="1" stop-color="#39FF6A" stop-opacity="0"/></radialGradient></defs>
+  <g id="dust"></g>
+  <g stroke="#6B6B6B" stroke-opacity=".75" stroke-width="1.5" fill="none">
+    <path d="M800 470 L870 300 L960 380 L1050 210 M960 380 L1110 450"/>
+    <path d="M1010 560 L1080 520 L1150 580"/>
+  </g>
+  <g id="stars"></g>
+</svg>
+<div class="txt">
+  <div class="lockup">
+    <svg width="58" height="50" viewBox="0 0 1840 1591" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1820,328 L1083,490 L988,20 L721,568 L20,719 L291,900 L604,808 L234,1571 L950,1009 L969,1351 L1298,1571 L1154,851 Z M936,708 L943,822 L683,1004 L791,752 Z M1232,620 L1123,698 L1117,653 Z M920,461 L927,523 L891,530 Z"/></svg>
+    Arkhestra<span class="tag">Docs</span>
+  </div>
+  <h1>Where the<br>stars begin.</h1>
+  <p><b>Web3 social trading, tickets and launchpad.</b></p>
+</div>
+<script>
+if (location.hash === '#docs') document.body.classList.add('docs');
+// Fixed seed so the PNG is the same on every render.
+let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+const ns = 'http://www.w3.org/2000/svg', dust = document.getElementById('dust'), stars = document.getElementById('stars');
+for (let i = 0; i < 260; i++) {
+  const c = document.createElementNS(ns, 'circle'), g = Math.round(90 + rnd() * 140), green = rnd() < .04;
+  c.setAttribute('cx', rnd() * 1200); c.setAttribute('cy', rnd() * 630); c.setAttribute('r', .6 + rnd() * 1.3);
+  c.setAttribute('fill', green ? '#39FF6A' : `rgb(${g},${g},${g})`); dust.append(c);
+}
+for (const [x, y] of [[800,470],[870,300],[960,380],[1050,210],[1110,450],[1010,560],[1080,520],[1150,580]]) {
+  const glow = document.createElementNS(ns, 'circle'); glow.setAttribute('cx', x); glow.setAttribute('cy', y); glow.setAttribute('r', 26); glow.setAttribute('fill', 'url(#g)');
+  const dot = document.createElementNS(ns, 'circle'); dot.setAttribute('cx', x); dot.setAttribute('cy', y); dot.setAttribute('r', 6); dot.setAttribute('fill', '#39FF6A');
+  stars.append(glow, dot);
+}
+</script>
+</body>
+</html>
