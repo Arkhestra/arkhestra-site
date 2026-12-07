@@ -123,7 +123,15 @@ import Base from '../layouts/Base.astro';
 </Base>
 
 <script>
-  import { startSpace } from '../scripts/space';
   document.getElementById('contact-form')!.addEventListener('submit', e => e.preventDefault());
-  startSpace(document.getElementById('space') as HTMLCanvasElement);
+
+  // three.js loads after first paint, and only when WebGL works.
+  const canvas = document.getElementById('space') as HTMLCanvasElement;
+  const probe = document.createElement('canvas');
+  if (!(probe.getContext('webgl2') || probe.getContext('webgl'))) {
+    canvas.style.background = 'radial-gradient(1200px 600px at 70% 20%,#0b140e,#000)';
+  } else {
+    const idle = (cb: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 200));
+    requestAnimationFrame(() => idle(() => { import('../scripts/space').then(m => m.startSpace(canvas)); }));
+  }
 </script>
