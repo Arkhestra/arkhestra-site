@@ -1,35 +1,61 @@
 ---
 title: Tickets
-description: Every Arkhestra user has a ticket. Holding someone's ticket is how you back them, and it unlocks things only holders get.
+description: Every Arkhestra creator has a ticket. Holding someone's ticket is how you back them, and it unlocks things only holders get.
 ---
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-Every Arkhestra user has a ticket. Holding someone's ticket is how you back them, and it unlocks things only holders get.
+Every Arkhestra creator has a ticket. Holding someone's ticket is how you back them, and it unlocks things only holders get.
 
 ## What a ticket is
 
-A ticket is an on-chain position tied to one person. It is made for you when you sign up. People can buy and sell it at any time, and the contract sets the price from the current supply.
+A ticket is an on-chain position tied to one person. Arkhestra creates yours when you sign up and pays the network fee for that.
 
-You can hold part of a ticket. The smallest step is `0.01`.
+You buy a ticket from its contract and sell it back to the contract. The contract sets the price from the current supply. See [Ticket pricing](/docs/pricing/). Tickets cannot be sent to another wallet.
+
+You can hold part of a ticket. Amounts move in steps of `0.01`, and the smallest amount is `0.01`.
+
+A ticket is named after its creator's handle, for example **MIRA**.
 
 ## What holding one gives you
 
-- **Copy trading.** Copy the trades the person posts, by hand or with auto-copy.
-- **Holders Chat.** Join the person's private room. The creator sets how many tickets you need.
-- **Fee share.** If the person launches a token with a holder share, you get part of its fees.
-- **Your stub.** Every holding gets a serial number, shown on your ticket stub.
+- **Copy trading.** Copy the creator's trades. See [Copy trading](/docs/copy/) and [Auto-copy](/docs/auto-copy/).
+- **Holders Chat.** Join the creator's private room. The creator sets how many tickets you need. See [Holders Chat](/docs/holders-chat/).
+- **Holder mark.** A mark next to your name in the creator's comments.
+- **Fee share.** If the creator launches a token and shares its fees with holders, you get part of them. See [Launchpad and holder share](/docs/launchpad/).
+
+If you sell all of a creator's tickets, you lose these.
 
 ## Buying and selling
 
-Open the ticket from a profile, a post or the Explore page. The trade panel shows the price, the fees, the price impact and the most you will pay before you confirm.
+The buy and sell panel shows what you pay or get, the fees, the price impact and the most you will pay before you confirm. Presets are 0.1, 0.5 and 1 ticket. Sell also has **Max**.
 
-:::note[Limits]
-One trade can spend at most 0.06 ETH on testnet. Price impact and slippage limits are set per trade.
+- **Slippage** is the only hard limit. If the price moves past it, the trade fails and nothing is bought or sold. The default is 1%.
+- **Price impact** is a warning only. It shows when a trade moves the price by more than your limit (3% by default). It does not block a ticket trade.
+
+:::caution[Testnet values]
+One trade can spend at most 0.06 ETH. Auto-signed trades use a budget of 0.1 ETH; when it runs out, you confirm once and set a new one. A trade confirms in about 20–80 seconds. These values can change before launch.
 :::
 
 ## The ticket page
 
-Each ticket has a page at `/@handle/ticket` with the price chart, recent trades, holders and your own stubs.
+Each ticket has a page at `arkhestra.app/@handle/ticket`. It shows:
+
+- the price chart (line or candles; 1H, 1D, 1W, 1M, All)
+- the buy and sell panel
+- the holder perks, including any share of launch fees
+- **Recent trades**, **Holders** and, if you hold the ticket, **Your stubs**
+
+The creator can trade their own ticket. Those trades carry a **Creator** label.
+
+## Stubs and serial numbers
+
+Every ticket trade gets a serial number, such as `No. 004218`. Your **Seat No.** is the serial of the buy that took you from no tickets to holding some. **Your stubs** shows one row for each time you held the ticket.
+
+## Creator reviews
+
+Anyone who is signed in can review a creator once, with a score from 1 to 10 and up to 280 characters. You cannot review yourself.
+
+Reviews by holders are shown apart. To count as a holder, you must have held the ticket for at least 3 days. If you sell, your review stays with a **Former holder** label and no longer counts toward the average.
 
 <CardGrid>
   <LinkCard title="Ticket pricing" href="/docs/pricing/" description="How the price moves with supply." />
