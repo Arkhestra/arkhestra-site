@@ -46,7 +46,7 @@ export default defineConfig({
           ],
         },
         { label: 'Resources', items: [s('FAQ', 'docs/faq'), s('Glossary', 'docs/glossary'), s('Brand kit', 'docs/brand'), s('Changelog', 'docs/changelog')] },
-        { label: 'Legal', items: [{ label: 'Terms of use', link: '/terms/' }, { label: 'Privacy policy', link: '/privacy/' }, s('Risk disclosure', 'docs/risk-disclosure')] },
+        { label: 'Legal', items: [s('Terms of use', 'docs/terms'), s('Privacy policy', 'docs/privacy'), s('Risk disclosure', 'docs/risk-disclosure')] },
       ],
     }),
   ],
