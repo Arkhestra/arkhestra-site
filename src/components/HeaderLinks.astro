@@ -1,0 +1,13 @@
+---
+// Replaces Starlight's SocialIcons: site links first, then the default social icons.
+// Starlight renders this in the header (desktop) and in the mobile menu footer.
+import Default from '@astrojs/starlight/components/SocialIcons.astro';
+---
+<a class="hl" href="/">Site</a>
+<a class="hl" href="/#contact">Contact</a>
+<Default />
+
+<style>
+  .hl { color: #A3A3A3; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .hl:hover { color: #fff; }
+</style>

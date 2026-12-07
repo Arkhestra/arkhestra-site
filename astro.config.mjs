@@ -19,6 +19,7 @@ export default defineConfig({
       components: {
         ThemeProvider: './src/components/DarkTheme.astro',
         ThemeSelect: './src/components/Empty.astro',
+        SocialIcons: './src/components/HeaderLinks.astro',
       },
       lastUpdated: false,
       sidebar: [
