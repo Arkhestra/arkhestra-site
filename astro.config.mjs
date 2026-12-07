@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import starlightLinksValidator from 'starlight-links-validator';
 
 /** @param {string} label @param {string} slug */
 const s = (label, slug) => ({ label, slug });
@@ -10,6 +11,8 @@ export default defineConfig({
   output: 'static',
   integrations: [
     starlight({
+      // Fails the build on broken links inside the docs. Site pages outside Starlight are allowed.
+      plugins: [starlightLinksValidator({ exclude: ['/', '/#contact', '/terms/', '/privacy/', '/blog/'] })],
       title: 'Arkhestra Docs',
       logo: { src: './src/assets/logo.svg', alt: 'Arkhestra' },
       favicon: '/favicon.svg',
