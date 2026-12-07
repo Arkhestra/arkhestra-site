@@ -1,0 +1,72 @@
+---
+import '@fontsource/barlow-condensed/600.css';
+import '@fontsource/barlow-condensed/700.css';
+import '@fontsource/schibsted-grotesk/400.css';
+import '@fontsource/schibsted-grotesk/600.css';
+import '@fontsource/schibsted-grotesk/700.css';
+import '@fontsource/martian-mono/400.css';
+import '../styles/site.css';
+
+interface Props { title: string; description?: string }
+const { title, description = 'Web3 social trading, tickets and launchpad.' } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<slot name="before" />
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 1840 1591"><path fill="currentColor" fill-rule="evenodd" d="M1820,328 L1083,490 L988,20 L721,568 L20,719 L291,900 L604,808 L234,1571 L950,1009 L969,1351 L1298,1571 L1154,851 Z M936,708 L943,822 L683,1004 L791,752 Z M1232,620 L1123,698 L1117,653 Z M920,461 L927,523 L891,530 Z"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+  <symbol id="ticket" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M14 4v12" stroke-dasharray="2 2"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="rocket" viewBox="0 0 24 24"><path d="M12 3c3 2 5 5.5 5 9.5L15 17H9l-2-4.5C7 8.5 9 5 12 3z"/><circle cx="12" cy="10" r="1.6"/><path d="M9 17l-2 4M15 17l2 4M12 17v4"/></symbol>
+  <symbol id="xlogo" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.3L1.8 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav" id="nav">
+    <a class="lockup" href="/" aria-label="Arkhestra home"><svg width="32" height="28" aria-hidden="true"><use href="#logo"/></svg>Arkhestra</a>
+    <nav aria-label="Main">
+      <a href="/docs/">Docs</a><span class="dd"><a href="/#about">Company</a><span class="ddm"><a href="/#about">About</a><a href="/#approach">Our approach</a></span></span><a href="/blog/">Blog</a><a href="/#contact">Contact</a>
+    </nav>
+    <span class="btn sm solid" role="link" aria-disabled="true">Open app <span class="soon">COMING SOON</span></span>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="main"><slot /></main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><span class="lockup" style="color:var(--text);font-size:22px"><svg width="28" height="24" aria-hidden="true"><use href="#logo"/></svg>Arkhestra</span><p style="margin-top:12px;max-width:260px">Web3 social trading, tickets and launchpad.</p></div>
+      <div><h4>Company</h4><a href="/#about">About</a><a href="/#approach">Our approach</a><a href="/#contact">Contact</a></div>
+      <div><h4>Resources</h4><a href="/docs/">Docs</a><a href="/blog/">Blog</a><a href="/#faq">FAQ</a></div>
+      <div><h4>Legal</h4><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div>
+      <div><h4>Social</h4><a href="https://x.com/arkhestraapp" rel="noopener">X (Twitter)</a></div>
+    </div>
+    <p class="disclaimer">Arkhestra is in development and runs on testnet. Testnet tokens have no value. Nothing on this site is financial advice or an offer to buy or sell any asset. Crypto assets are risky and you can lose money.</p>
+    <div class="fbase"><span>© 2026 Arkhestra</span><span>No cookies. No tracking.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>
+  const hdr = document.querySelector('header')!, nav = document.getElementById('nav')!, mb = document.querySelector<HTMLButtonElement>('.menu-btn')!;
+  const onScroll = () => hdr.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  mb.addEventListener('click', () => { const o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', String(o)); hdr.classList.add('scrolled'); });
+  nav.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .18 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
