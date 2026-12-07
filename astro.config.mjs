@@ -9,10 +9,12 @@ const s = (label, slug) => ({ label, slug });
 export default defineConfig({
   site: 'https://arkhestra.com',
   output: 'static',
+  // Legal text lives in the docs; the short site URLs point there.
+  redirects: { '/terms': '/docs/terms/', '/privacy': '/docs/privacy/' },
   integrations: [
     starlight({
       // Fails the build on broken links inside the docs. Site pages outside Starlight are allowed.
-      plugins: [starlightLinksValidator({ exclude: ['/', '/#contact', '/terms/', '/privacy/', '/blog/'] })],
+      plugins: [starlightLinksValidator({ exclude: ['/', '/#contact', '/blog/', '/brand/**'] })],
       title: 'Arkhestra Docs',
       logo: { src: './src/assets/logo.svg', alt: 'Arkhestra' },
       favicon: '/favicon.svg',

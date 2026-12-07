@@ -61,4 +61,4 @@ You cannot change this choice later. The author can always reply.
 
 ## Reports
 
-You can report a post or a comment. After 5 reports it is hidden until the team reviews it.
+You can report a post or a comment, with a reason. A post is hidden after 5 people report it. A comment is hidden after a set number of reports. Hidden content stays hidden until the team reviews it.
