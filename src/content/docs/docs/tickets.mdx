@@ -1,0 +1,37 @@
+---
+title: Tickets
+description: Every Arkhestra user has a ticket. Holding someone's ticket is how you back them, and it unlocks things only holders get.
+---
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Every Arkhestra user has a ticket. Holding someone's ticket is how you back them, and it unlocks things only holders get.
+
+## What a ticket is
+
+A ticket is an on-chain position tied to one person. It is made for you when you sign up. People can buy and sell it at any time, and the contract sets the price from the current supply.
+
+You can hold part of a ticket. The smallest step is `0.01`.
+
+## What holding one gives you
+
+- **Copy trading.** Copy the trades the person posts, by hand or with auto-copy.
+- **Holders Chat.** Join the person's private room. The creator sets how many tickets you need.
+- **Fee share.** If the person launches a token with a holder share, you get part of its fees.
+- **Your stub.** Every holding gets a serial number, shown on your ticket stub.
+
+## Buying and selling
+
+Open the ticket from a profile, a post or the Explore page. The trade panel shows the price, the fees, the price impact and the most you will pay before you confirm.
+
+:::note[Limits]
+One trade can spend at most 0.06 ETH on testnet. Price impact and slippage limits are set per trade.
+:::
+
+## The ticket page
+
+Each ticket has a page at `/@handle/ticket` with the price chart, recent trades, holders and your own stubs.
+
+<CardGrid>
+  <LinkCard title="Ticket pricing" href="/docs/pricing/" description="How the price moves with supply." />
+  <LinkCard title="Fees" href="/docs/fees/" description="The split on every ticket trade." />
+</CardGrid>
