@@ -33,7 +33,9 @@ header.scrolled{background:rgba(0,0,0,.7);backdrop-filter:blur(12px);-webkit-bac
   .nav.open nav a{padding:12px 0;border-bottom:1px solid var(--border);font-size:17px}}
 
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;text-align:center}
+/* Content height on phones; from 768px a bit under the screen so the next section peeks in. */
+.hero{display:flex;align-items:center;padding:110px 0 70px;text-align:center}
+@media (min-width:768px){.hero{min-height:88svh}.hero+section{padding-top:40px}}
 .hero .wrap{display:flex;flex-direction:column;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;color:var(--t2);border:1px solid var(--strong);border-radius:999px;padding:4px 12px 4px 10px;background:var(--glass);backdrop-filter:blur(6px)}
 .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
@@ -41,8 +43,6 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(60px,11vw,150px);l
 .lead{font-size:clamp(17px,1.7vw,21px);line-height:1.5;color:var(--t2);max-width:560px}
 .lead b{color:var(--text);font-weight:600}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;justify-content:center}
-.scrollhint{margin-top:64px;font-family:var(--mono);font-size:11px;color:var(--t3);display:flex;flex-direction:column;align-items:center;gap:10px}
-.scrollhint i{width:1px;height:46px;background:linear-gradient(var(--t3),transparent)}
 
 /* sections */
 section{padding:120px 0}
