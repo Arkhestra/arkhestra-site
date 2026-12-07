@@ -55,7 +55,7 @@ export function startSpace(canvas: HTMLCanvasElement): void {
   const lineMat = new LineBasicMaterial({ color: 0x6b6b6b, transparent: true, opacity: .75 });
   shapes.forEach((pts, k) => {
     const G = new Group(); const z = -k * (DEPTH / shapes.length);
-    const side = small ? 0 : (k % 2 ? -8 : 8); G.position.set(side, k === 0 ? (small ? 6 : 0) : 0, z - 6);
+    const side = small ? 0 : (k % 2 ? -8 : 8); G.position.set(side, 0, z - 6);
     const V = pts.map(p => new Vector3(...p));
     V.forEach(v => {
       const m = new Mesh(dot, dotMat); m.position.copy(v); G.add(m);
@@ -66,8 +66,31 @@ export function startSpace(canvas: HTMLCanvasElement): void {
     scene.add(G); groups.push(G);
   });
 
-  function size() { const w = innerWidth, h = innerHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
-  size(); addEventListener('resize', size);
+  // First constellation: right of the hero text at >=960px, above it (and dimmer) below.
+  // Bounds of shape 0 incl. glow and its y-rotation swing: x ±8.6, y -5.5..7.5 (centre y 1).
+  const first = groups[0]!, HW = 8.6, HH = 6.5, CY = 1, GAP = 48;
+  const hero = ['.eyebrow', '#h1', '.lead', '.cta'].map(q => document.querySelector(q)).filter((e): e is Element => !!e);
+  function placeFirst() {
+    const w = innerWidth, h = innerHeight, wide = w >= 960;
+    const ppu = (h / 2) / (Math.tan(cam.fov * Math.PI / 360) * (24 - first.position.z)); // px per world unit at its depth
+    const rects = hero.map(e => e.getBoundingClientRect());
+    let sc: number, x: number, y: number;
+    if (wide) {
+      const left = Math.max(...rects.map(r => r.right)) + GAP, right = w - 32;
+      sc = Math.min(1, (right - left) / 2 / ppu / HW);
+      x = ((left + right) / 2 - w / 2) / ppu; y = -CY * sc;
+    } else {
+      const top = 68 + 20, bottom = Math.min(...rects.map(r => r.top + scrollY)) - 20;
+      sc = Math.max(0, Math.min(1, (bottom - top) / 2 / ppu / HH, (w / 2 - 16) / ppu / HW));
+      x = 0; y = (h / 2 - (top + bottom) / 2) / ppu - CY * sc;
+    }
+    first.scale.setScalar(sc); first.position.x = x; first.position.y = y;
+    const dim = wide ? 1 : .6; // 40% less bright on narrow screens
+    dotMat.color.setHex(0x39ff6a).multiplyScalar(dim); glowMat.opacity = dim; lineMat.opacity = .75 * dim;
+  }
+
+  function size() { const w = innerWidth, h = innerHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); placeFirst(); }
+  size(); addEventListener('resize', size); document.fonts?.ready.then(placeFirst);
 
   let mx = 0, my = 0, cz = 24;
   addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
