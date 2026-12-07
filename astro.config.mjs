@@ -27,6 +27,14 @@ export default defineConfig({
         SocialIcons: './src/components/HeaderLinks.astro',
       },
       lastUpdated: false,
+      // Starlight already adds canonical, og:title/description/type/url and the twitter card.
+      head: [
+        { tag: 'meta', attrs: { property: 'og:image', content: 'https://arkhestra.com/og-docs.png' } },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+        { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://arkhestra.com/og-docs.png' } },
+        { tag: 'meta', attrs: { name: 'theme-color', content: '#000000' } },
+      ],
       sidebar: [
         { label: 'Getting started', items: [s('Introduction', 'docs'), s('Quick start', 'docs/quick-start'), s('Sign in and wallets', 'docs/accounts')] },
         {

@@ -7,8 +7,10 @@ import '@fontsource/schibsted-grotesk/700.css';
 import '@fontsource/martian-mono/400.css';
 import '../styles/site.css';
 
-interface Props { title: string; description?: string }
-const { title, description = 'Web3 social trading, tickets and launchpad.' } = Astro.props;
+interface Props { title: string; description?: string; type?: 'website' | 'article' }
+const { title, description = 'Web3 social trading, tickets and launchpad.', type = 'website' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const image = new URL('/og.png', Astro.site).href;
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -17,6 +19,19 @@ const { title, description = 'Web3 social trading, tickets and launchpad.' } = A
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:type" content={type}>
+<meta property="og:url" content={canonical}>
+<meta property="og:site_name" content="Arkhestra">
+<meta property="og:image" content={image}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@arkhestraapp">
+<meta name="twitter:image" content={image}>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
