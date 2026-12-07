@@ -1,0 +1,48 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+
+const s = (label, slug) => ({ label, slug });
+
+export default defineConfig({
+  site: 'https://arkhestra.com',
+  output: 'static',
+  integrations: [
+    starlight({
+      title: 'Arkhestra Docs',
+      logo: { src: './src/assets/logo.svg', alt: 'Arkhestra' },
+      favicon: '/favicon.svg',
+      customCss: ['./src/styles/starlight.css'],
+      social: [{ icon: 'x.com', label: 'X', href: 'https://x.com/arkhestraapp' }],
+      // Dark only: no theme switch, theme forced to dark.
+      components: {
+        ThemeProvider: './src/components/DarkTheme.astro',
+        ThemeSelect: './src/components/Empty.astro',
+      },
+      lastUpdated: false,
+      sidebar: [
+        { label: 'Getting started', items: [s('Introduction', 'docs'), s('Quick start', 'docs/quick-start'), s('Sign in and wallets', 'docs/accounts')] },
+        {
+          label: 'Core concepts',
+          items: [
+            s('The feed and posts', 'docs/feed'), s('Tickets', 'docs/tickets'), s('Ticket pricing', 'docs/pricing'),
+            s('Fees', 'docs/fees'), s('Copy trading', 'docs/copy'), s('Auto-copy', 'docs/auto-copy'),
+            s('Holders Chat', 'docs/holders-chat'), s('Launchpad and holder share', 'docs/launchpad'),
+            s('Earnings and claims', 'docs/earnings'), s('Referrals', 'docs/referrals'),
+          ],
+        },
+        { label: 'Safety', items: [s('Auto-sign and spend limits', 'docs/auto-sign'), s('Risk controls', 'docs/risk'), s('Security and audits', 'docs/security')] },
+        { label: 'Networks', items: [s('Supported networks', 'docs/networks'), s('Cross-chain buy', 'docs/cross-chain')] },
+        {
+          label: 'Developers',
+          items: [
+            s('Architecture', 'docs/architecture'), s('Smart contracts', 'docs/contracts'),
+            { label: 'Contract addresses', slug: 'docs/addresses', badge: { text: 'TESTNET', variant: 'default' } },
+          ],
+        },
+        { label: 'Resources', items: [s('FAQ', 'docs/faq'), s('Glossary', 'docs/glossary'), s('Brand kit', 'docs/brand'), s('Changelog', 'docs/changelog')] },
+        { label: 'Legal', items: [s('Terms of use', 'docs/terms'), s('Privacy policy', 'docs/privacy'), s('Risk disclosure', 'docs/risk-disclosure')] },
+      ],
+    }),
+  ],
+});

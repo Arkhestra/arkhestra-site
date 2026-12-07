@@ -1,0 +1,5 @@
+_design/
+_reports/
+node_modules/
+dist/
+.astro/
