@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+/** @param {string} label @param {string} slug */
 const s = (label, slug) => ({ label, slug });
 
 export default defineConfig({
