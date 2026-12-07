@@ -9,13 +9,13 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month:
   <section class="page">
     <div class="wrap">
       <p class="kicker">BLOG</p>
-      <h2>News and updates.</h2>
+      <h1>News and updates.</h1>
       <div class="news">
         {posts.length === 0 && <div class="glass post-card empty">No posts yet.</div>}
         {posts.map(p => (
           <a class="glass post-card" href={`/blog/${p.id}/`}>
             <span class="meta"><time datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time></span>
-            <h3>{p.data.title}</h3>
+            <h2>{p.data.title}</h2>
             {p.data.description && <p>{p.data.description}</p>}
             <span class="more">Read →</span>
           </a>

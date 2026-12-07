@@ -47,7 +47,9 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(60px,11vw,150px);l
 /* sections */
 section{padding:120px 0}
 .kicker{font-family:var(--mono);font-size:12px;color:var(--t3);margin-bottom:14px}
-h2{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.4vw,68px);line-height:.98;letter-spacing:-.005em}
+h2,.page h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.4vw,68px);line-height:.98;letter-spacing:-.005em}
+/* Page titles are h1 for the outline but look like section titles. */
+.page h1{margin:0;text-shadow:none}
 .sub{color:var(--t2);font-size:18px;line-height:1.55;max-width:620px;margin-top:18px}
 .glass{background:var(--glass);border:1px solid rgba(255,255,255,.08);border-radius:18px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:52px}
@@ -71,7 +73,7 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.4vw,68px);l
 .post-card{padding:26px;display:flex;flex-direction:column;gap:12px;text-decoration:none;min-height:230px;transition:border-color .2s}
 .post-card:hover{border-color:rgba(255,255,255,.25)}
 .post-card .meta{font-family:var(--mono);font-size:11px;color:var(--t3);display:flex;gap:10px}
-.post-card h3{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.05}
+.post-card h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.05}
 .post-card p{color:var(--t2);font-size:15px;line-height:23px}
 .post-card .more{margin-top:auto;font-weight:600;font-size:14px}
 .post-card.empty{justify-content:center;align-items:center;text-align:center;color:var(--t3);border-style:dashed}
@@ -107,7 +109,8 @@ input::placeholder,textarea::placeholder{color:var(--t3)}
 
 footer{border-top:1px solid var(--border);background:#000;padding:56px 0 40px;color:var(--t3);font-size:14px}
 .fgrid{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:30px}
-.fgrid h4{font-size:13px;color:var(--text);font-weight:600;margin-bottom:12px}
+/* h2 so every page keeps a gapless outline; styled as a small label. */
+.fgrid h2{font-family:inherit;line-height:inherit;letter-spacing:0;font-size:13px;color:var(--text);font-weight:600;margin-bottom:12px}
 .fgrid a{display:block;text-decoration:none;padding:4px 0}.fgrid a:hover{color:var(--text)}
 .fbase{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:44px;padding-top:24px;border-top:1px solid var(--border)}
 @media (max-width:860px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}

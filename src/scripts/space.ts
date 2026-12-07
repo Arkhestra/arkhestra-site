@@ -10,7 +10,8 @@ const FALLBACK = 'radial-gradient(1200px 600px at 70% 20%,#0b140e,#000)';
 export function startSpace(canvas: HTMLCanvasElement): void {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let R: WebGLRenderer;
-  try { R = new WebGLRenderer({ canvas, antialias: true }); } catch { canvas.style.background = FALLBACK; return; }
+  // No GPU (software WebGL) would block the main thread for seconds: use the static background instead.
+  try { R = new WebGLRenderer({ canvas, antialias: true, failIfMajorPerformanceCaveat: true }); } catch { canvas.style.background = FALLBACK; return; }
 
   // Match the design's r128 look: no sRGB conversion.
   ColorManagement.enabled = false;

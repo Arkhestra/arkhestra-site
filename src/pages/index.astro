@@ -126,10 +126,14 @@ import Base from '../layouts/Base.astro';
 <script>
   document.getElementById('contact-form')!.addEventListener('submit', e => e.preventDefault());
 
-  // three.js loads after first paint, and only when WebGL works.
+  // three.js loads after first paint, and only when WebGL runs on a GPU:
+  // software WebGL (SwiftShader, llvmpipe) blocks the main thread for seconds, so it gets the static background.
   const canvas = document.getElementById('space') as HTMLCanvasElement;
   const probe = document.createElement('canvas');
-  if (!(probe.getContext('webgl2') || probe.getContext('webgl'))) {
+  const gl = probe.getContext('webgl2') || probe.getContext('webgl');
+  const info = gl?.getExtension('WEBGL_debug_renderer_info');
+  const soft = !!gl && /swiftshader|llvmpipe|software/i.test(String(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER)));
+  if (!gl || soft) {
     canvas.style.background = 'radial-gradient(1200px 600px at 70% 20%,#0b140e,#000)';
   } else {
     const idle = (cb: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 200));
