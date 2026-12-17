@@ -23,9 +23,9 @@ The contact form is not open yet. When it opens, this page will say what it stor
 
 | Data | Why |
 | --- | --- |
-| Your X account: handle, name and profile photo. The handle shown refreshes each time you sign in. | You sign in with X, and your profile shows it. |
+| Your X account: X username, X id, display name and avatar. We do not get your email address from X. The username shown refreshes each time you sign in. | You sign in with X, and your profile shows it. |
 | Profile details you add in Edit profile, such as a photo and a banner | To show your profile |
-| Backup sign-in: your email address or Google account, if you add one | To let you sign in if you cannot use X |
+| Backup sign-in: your email address or Google account, if you add one. Privy, our sign-in provider, holds these links; we do not store them. | To let you sign in if you cannot use X |
 | Your wallet addresses (the Arkhestra wallet and any connected wallet) | To show your balances, trades and earnings |
 | Who referred you | To pay your referrer their share. It is also recorded on-chain. |
 | Posts, comments, reposts, likes, saves and follows | To run the social feed |
@@ -45,13 +45,14 @@ The contact form is not open yet. When it opens, this page will say what it stor
 
 ### Messages
 
-- Direct message requests you do not answer are deleted after 30 days.
+- Direct messages stay until both sides delete them.
+- Message requests you do not answer are deleted after 30 days.
 - You can delete a message for yourself. You can edit or delete your own message for everyone within 15 minutes of sending it. Earlier versions of edited messages are stored.
 - When a message is reported, the team sees that message and the 10 before it.
 
 ### How long data is kept
 
-Reports on messages are kept for 90 days. Other retention periods are not decided yet.
+Reports on messages are kept for 90 days. Message requests are kept for 30 days. Direct messages stay until both sides delete them. On-chain data cannot be deleted.
 
 ### Who else handles your data
 
@@ -68,11 +69,11 @@ Not decided yet.
 
 ### Deleting your account
 
-Not decided yet. There is no way to delete an account yet.
+Coming soon. There is no way to delete an account yet.
 
 ### Contact
 
-Not decided yet. For now, message [@arkhestraapp](https://x.com/arkhestraapp) on X.
+Coming soon.
 
 ## Changes
 

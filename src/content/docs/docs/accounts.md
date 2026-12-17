@@ -9,7 +9,7 @@ You sign in with X. Arkhestra makes a wallet for you, so you can trade without a
 
 New accounts start with **X**. It is the only way to create an account.
 
-After that, you can add **email** or **Google** as a backup sign-in. A backup only signs you in to an account that already exists. It never creates a new one.
+Apple sign-in is planned before mainnet. After that, you can add **email** or **Google** as a backup sign-in. A backup only signs you in to an account that already exists. It never creates a new one.
 
 - To add or remove a backup, open **Settings › Account › Sign-in methods**. X cannot be removed there.
 - If your account has only X, a banner reminds you to add a backup. You can hide it for 7 days.
@@ -46,7 +46,7 @@ Arkhestra never asks for your seed phrase or private key.
 
 Every transaction needs a network fee, paid in the network's own token (for example ETH, BNB or SOL).
 
-- **Arkhestra wallet:** in-app buys and sells are covered. You pay the fee for sends and [claims](/docs/earnings/).
+- **Arkhestra wallet:** in-app buys and sells are covered (gas is sponsored on supported networks). You pay the fee for sends and [claims](/docs/earnings/).
 - **Connected wallet:** you pay the fee for everything.
 
 There is no separate step for the fee. It comes out of your balance when the transaction is sent. If you do not have enough, the app tells you before anything is sent.

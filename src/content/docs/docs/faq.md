@@ -7,7 +7,7 @@ description: Short answers to the questions new users ask most.
 
 ### What is Arkhestra?
 
-A social trading app. Traders post their trades, you follow them, hold their tickets and copy what they post. It also has a launchpad where creators can share fees with their ticket holders. See [Introduction](/docs/).
+A social trading app. Traders post their trades, you follow them, hold their tickets and copy what they post. It also has its own launchpad, in development, where creators can share fees with their ticket holders. See [Introduction](/docs/).
 
 ### Can I use the app now?
 
@@ -33,7 +33,7 @@ Yes. Amounts move in steps of 0.01 ticket, from 0.01. See [Tickets](/docs/ticket
 
 ### What does a trade cost?
 
-A ticket trade pays a 10% fee: 5% to the creator and 5% to the platform. Token swaps pay 0.50%. You also pay a network fee, unless it is covered. These are testnet values. See [Fees](/docs/fees/).
+A ticket trade pays a 7% fee: 4% to the creator and 3% to the platform. Token swaps pay 0.50%. You also pay a network fee, unless it is covered (gas is sponsored on supported networks). Rates can change, and testnet may still charge the earlier rates. See [Fees](/docs/fees/).
 
 ## Copy trading
 
@@ -71,7 +71,7 @@ Not yet. An external security audit comes before any mainnet launch. See [Securi
 
 ### Which networks does it support?
 
-On testnet, tickets run on Robinhood Chain testnet. Some other networks are wallet only. Launch networks are not decided yet. See [Supported networks](/docs/networks/).
+On testnet, tickets run on Robinhood Chain testnet. Some other networks are wallet only. Planned launch networks: Robinhood Chain, Solana, Base, BNB Chain, Monad, Arc, Elysium and Ink. Second wave: HyperEVM, Ethereum and Arbitrum. Tickets are on Robinhood Chain only. See [Supported networks](/docs/networks/).
 
 ### Can I buy on one network with funds on another?
 
@@ -81,11 +81,11 @@ Not yet. Cross-chain buy is in development. See [Cross-chain buy](/docs/cross-ch
 
 ### How do I launch a token?
 
-Launching is not open yet. When it opens, you can choose a share of the token's fees for your ticket holders, fixed forever. See [Launchpad and holder share](/docs/launchpad/).
+Launching is not open yet. Arkhestra is building its own launchpad. When it opens, you can choose a share of the token's fees for your ticket holders, fixed forever. Liquidity is locked on Uniswap v4 (EVM), the creator tax is up to 10%, and there is snipe protection. See [Launchpad and holder share](/docs/launchpad/).
 
 ### How do referrals work?
 
-Share your link. When someone signs up through it, you get part of the fee on their ticket trades. See [Referrals](/docs/referrals/).
+Share your link (arkhestra.app/r/CODE). When someone signs up through it, you get a lifetime 15% of the fee on their ticket trades. See [Referrals](/docs/referrals/).
 
 ### How do I get my earnings?
 

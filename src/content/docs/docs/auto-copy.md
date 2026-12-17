@@ -47,7 +47,7 @@ This budget is separate from your [auto-sign budget](/docs/accounts/#auto-sign).
 | --- | --- | --- |
 | Daily loss stop (per trader) | −15% | 1–100% |
 | Max slippage | 1% | 0.5, 1, 2% |
-| Token price impact limit | Not decided yet | 1, 3, 5% |
+| Token price impact limit | 3% | 1, 3, 5% |
 | Ticket price impact limit | Off | Off, 1, 3, 5% |
 | Take-profit | +50% | Off, +25, +50, +100% |
 | Stop-loss | −20% | Off, −10, −20, −30% |
@@ -74,8 +74,11 @@ Arkhestra can switch auto-copy off for everyone, for example during an incident.
 
 ## Networks
 
-Auto-copy does not cover Solana yet.
+Auto-copy works on EVM networks and on Solana. On Solana it copies token trades; tickets are on Robinhood Chain only.
+
+- A Solana copy uses your Arkhestra wallet and the Solana auto-sign limits: at most 1.5 SOL per trade, inside the 2.5 SOL budget.
+- A Solana copy never spends more than the trader spent on that trade.
 
 :::caution[Testnet values]
-Every copy is capped at 0.06 ETH per trade. Defaults and limits can change before launch.
+Every EVM copy is capped at 0.06 ETH per trade. Defaults and limits can change before launch.
 :::

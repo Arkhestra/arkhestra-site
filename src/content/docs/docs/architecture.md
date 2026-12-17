@@ -40,7 +40,7 @@ Sends, claims and launches are always confirmed by you in the wallet.
 
 ## Smart contracts
 
-Ticket economics live on-chain: ticket prices, fees, referrals and holder rewards. Token swaps go through Arkhestra's own small swap contract. Token launches run on external launchpads; Arkhestra does not deploy launch contracts. See [Smart contracts](/docs/contracts/).
+Ticket economics live on-chain: ticket prices, fees, referrals and holder rewards. Token swaps go through Arkhestra's own small swap contract. Token launches will run on Arkhestra's own launchpad, which is in development. See [Smart contracts](/docs/contracts/).
 
 ## Indexer
 

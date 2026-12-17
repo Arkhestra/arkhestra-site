@@ -12,7 +12,7 @@ Arkhestra runs on **testnets** today. Testnet tokens have no value.
 | Robinhood Chain testnet | EVM | Tickets, token swaps, deposits, sends, claims. This is the default network. |
 | Base Sepolia | EVM | **Wallet only**: balance, network fee and deposit |
 | Arbitrum Sepolia | EVM | **Wallet only**: balance, network fee and deposit |
-| Solana devnet | Solana | Wallet, deposits and token swaps. No tickets. Auto-copy does not cover Solana yet. |
+| Solana devnet | Solana | Wallet, deposits and token swaps. No tickets. Auto-copy covers token trades on Solana too. |
 
 **Tickets live on Robinhood Chain only.** Ticket trading works only where Arkhestra's ticket contracts are deployed. See [Contract addresses](/docs/addresses/).
 
@@ -32,7 +32,13 @@ MetaMask remembers a network for each site. To change it, use the site connectio
 
 ## Launch networks
 
-Not decided yet.
+Rates, limits and the list can change. There is no mainnet date.
+
+**Planned launch networks:** Robinhood Chain, Solana, Base, BNB Chain, Monad, Arc, Elysium, Ink.
+
+**Second wave:** HyperEVM, Ethereum, Arbitrum.
+
+Tickets are on Robinhood Chain only.
 
 ## Buying on another network
 

@@ -20,14 +20,9 @@ Until a new user's referral is recorded, their ticket buys wait for a moment. Th
 
 ## What you earn
 
-The ticket fee is 10% of each trade. As a referrer you get:
+The ticket fee is 7% of each trade: 4% to the creator and 3% to the platform. As a referrer you get a lifetime 15% of the fee on every ticket trade of the person you referred, the first one included. That is 1.05% of the trade.
 
-| Trade by the person you referred | Your share of the trade |
-| --- | --- |
-| The first-ever buy of a creator's ticket | 2% (20% of the fee) |
-| Any other buy or sell, on any creator's ticket | 2% (20% of the fee) |
-
-Your share comes out of the platform's part of the fee, so the creator's share does not change. On a first-ever buy, the creator gets 3% and the platform 5%. On every other trade, the creator gets 5% and the platform 3%. See [Fees](/docs/fees/).
+Your share comes out of the platform's part of the fee, so the creator's share does not change. The creator gets 4% and the platform 1.95%. See [Fees](/docs/fees/).
 
 Only trades made with the referred person's **Arkhestra wallet** earn a referral share. Trades from a connected wallet do not.
 
@@ -35,6 +30,6 @@ Only trades made with the referred person's **Arkhestra wallet** earn a referral
 
 Referral earnings collect until you claim them in **Wallet › Earnings**. See [Earnings and claims](/docs/earnings/).
 
-:::caution[Testnet values]
-These shares are the current testnet settings. They can change before launch.
+:::caution[Rates can change]
+Rates can change. Testnet may still charge the earlier rates.
 :::

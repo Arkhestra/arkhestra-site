@@ -5,21 +5,20 @@ description: Every ticket trade and swap pays a fee. The panel shows it before y
 
 Every ticket trade and every swap pays a fee. The panel shows it before you confirm.
 
-:::caution[Testnet values]
-The numbers below are the current testnet settings. Arkhestra sets these percentages, and they can change before launch.
+:::caution[Rates can change]
+Rates can change. Testnet may still charge the earlier rates.
 :::
 
 ## Ticket trades
 
-A ticket trade pays a fee of 10% of the trade value. On a buy it is added on top. On a sell it is taken from what you get.
+A ticket trade pays a fee of 7% of the trade value: 4% to the creator and 3% to the platform. On a buy it is added on top. On a sell it is taken from what you get.
 
 | Case | Creator | Referrer | Platform |
 | --- | --- | --- | --- |
-| Normal trade | 5% | — | 5% |
-| A referred user makes the first-ever buy of a creator's ticket | 3% | 2% | 5% |
-| Any other buy or sell by a referred user | 5% | 2% | 3% |
+| Normal trade | 4% | — | 3% |
+| Any trade by a referred user, the first ticket trade included | 4% | 1.05% | 1.95% |
 
-You pay the same 10% in every case. Only the split changes. The referrer's share comes out of the platform's part, never the creator's. See [Referrals](/docs/referrals/).
+You pay the same 7% in every case. Only the split changes. The referrer gets a lifetime 15% of the fee (1.05% of the trade), paid from the platform's part, never the creator's. See [Referrals](/docs/referrals/).
 
 The ticket contract caps the creator and platform fees together at 20%.
 
@@ -27,11 +26,13 @@ The ticket contract caps the creator and platform fees together at 20%.
 
 Swaps pay a fee of **0.50%**. Very small swaps pay a minimum fee instead (0.000005 ETH on testnet). The swap contract caps the fee at 1%.
 
+A trade is refused ("Too small to trade") if its effective fee is more than 5% of its value. Enter a larger amount.
+
 ## Network fees
 
 Every trade also needs a network fee (gas).
 
-- With your **Arkhestra wallet**, in-app buys and sells are covered for you.
+- With your **Arkhestra wallet**, in-app buys and sells are covered for you: gas is sponsored on supported networks.
 - Sends and [claims](/docs/earnings/) are not covered: you pay the network fee.
 - A **connected wallet** pays its own network fee for everything.
 

@@ -9,7 +9,7 @@ These terms are a draft. They are not in force.
 
 ## What Arkhestra is
 
-Arkhestra is a social trading app. Traders post their trades, and people who hold their tickets can copy them. Creators can launch tokens on external launchpads and share part of the fees with their ticket holders. See [Introduction](/docs/).
+Arkhestra is a social trading app. Traders post their trades, and people who hold their tickets can copy them. Creators will be able to launch tokens on Arkhestra's own launchpad, which is in development, and share part of the fees with their ticket holders. See [Introduction](/docs/).
 
 ## Testnet only
 

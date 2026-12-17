@@ -11,16 +11,22 @@ Launching is not available yet. The details on this page can change before it op
 
 ## Where tokens launch
 
-Tokens launch on an external launchpad. Arkhestra connects you to it; it does not run its own launch contracts. The first launchpad is on Robinhood Chain. Other networks show **Coming soon**.
+Arkhestra builds its own launchpad. It is in development. It will have:
+
+- Locked Uniswap v4 liquidity (EVM networks).
+- A creator tax of up to 10%.
+- A holder share on every network.
+- Snipe protection.
+
+See [Supported networks](/docs/networks/#launch-networks) for the planned networks.
 
 ## The steps
 
 1. **Network**
-2. **Launchpad**
-3. **Token details** (the description is up to 280 characters)
-4. **Holder fee share**
-5. **Review**
-6. **Launched**
+2. **Token details** (the description is up to 280 characters)
+3. **Holder fee share**
+4. **Review**
+5. **Launched**
 
 A launch is never auto-signed: you confirm it in your wallet. The launch cost is not refunded, and a launch cannot be undone.
 
@@ -44,10 +50,6 @@ Because the payout is spread over time, buying a ticket right before a payout an
 - If nobody holds your ticket when a payout arrives, the holders' part of that payout goes to you.
 - Your own part is never sent to you automatically. You claim it in **Wallet › Earnings**.
 - Arkhestra triggers payouts and pays their network fee. Anyone, you included, can also trigger a payout at any time and pay that fee themselves.
-
-## Not decided yet
-
-How fees move from the launchpad to Arkhestra is not decided yet. It can change how and when payouts happen.
 
 :::caution[Testnet values]
 The 24-hour period and the 0.001 minimum are the current contract defaults. They can change before launch.

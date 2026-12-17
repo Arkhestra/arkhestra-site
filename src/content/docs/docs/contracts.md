@@ -3,7 +3,7 @@ title: Smart contracts
 description: What each Arkhestra contract does, its key rules and its limits.
 ---
 
-Arkhestra's contracts cover ticket economics and in-app swaps. Token launches use external launchpads, so Arkhestra has no launch contracts. There is no Solana program; tickets are on EVM only.
+Arkhestra's contracts cover ticket economics and in-app swaps. Arkhestra's own launchpad is in development; its launch contracts are not listed here yet. There is no Solana program; tickets are on EVM only.
 
 :::danger[Testnet, not audited]
 These contracts run on testnet only and have not had an external audit. An audit comes before any mainnet use. See [Security and audits](/docs/security/).
@@ -31,7 +31,7 @@ One contract per creator. You buy tickets from it and sell them back to it.
 - Tickets cannot be transferred.
 - Rounding favours the contract: buy costs and fees round up, sell proceeds round down.
 - Every buy has a maximum total cost, every sell a minimum amount out, and both have a deadline. A trade that would fill worse fails instead.
-- Fee: creator fee plus platform fee on every trade (5% + 5% on testnet). Together they are capped at 20%. Referral shares are described in [Fees](/docs/fees/).
+- Fee: creator fee plus platform fee on every trade (4% + 3%; testnet may still charge the earlier 5% + 5%). Together they are capped at 20%. Rates can change. Referral shares are described in [Fees](/docs/fees/).
 - Earnings are pull payments: they collect in the contract until you claim them. A wallet that cannot receive funds cannot block trading.
 - **Holder rewards** stream over a fixed period (24 hours by default, 1 hour to 7 days, fixed when the ticket is created). Holders earn in proportion to tickets × time. Deposits below a minimum (0.001 by default) wait until more arrives. Rewards that stream while nobody holds the ticket go to the creator.
 
@@ -60,7 +60,7 @@ One contract per token launch. It receives the launch's dev fees and splits them
 
 **Main functions:** `distribute`, `pendingDistribution`, `withdraw`, `withdrawTo`
 
-See [Launchpad and holder share](/docs/launchpad/). How fees reach this contract from the launchpad is not decided yet.
+See [Launchpad and holder share](/docs/launchpad/). Arkhestra's own launchpad is in development.
 
 ## Swap router
 

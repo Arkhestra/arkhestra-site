@@ -23,7 +23,7 @@ The defaults and caps below are the current testnet settings. They can change be
 | Daily loss stop | Auto-copy, per trader | −15% | 1–100% | When the day's copies of that trader are down this much, new buys from them stop until 00:00 UTC. Sells, take-profit and stop-loss still run. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
 | Take-profit | Auto-copied positions | +50% | Off, +25, +50, +100% | Sells the position at that gain. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
 | Stop-loss | Auto-copied positions | −20% | Off, −10, −20, −30% | Sells the position at that loss. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
-| Auto-copy price impact, tokens | Auto-copy | Not decided yet | 1, 3, 5% | Skips a copy above the limit. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
+| Auto-copy price impact, tokens | Auto-copy | 3% | 1, 3, 5% | Skips a copy above the limit. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
 | Auto-copy price impact, tickets | Auto-copy | Off | Off, 1, 3, 5% | Skips a copy above the limit. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
 | Copy size cap | Ticket copies | The trader's own amount | — | A copy never spends more than the trader did. All copies of one trade together spend at most twice that. | [Auto-copy](/docs/auto-copy/#size) |
 | Skip unverified and new tokens | Auto-copy | On | On, Off | Does not copy unverified tokens or tokens younger than 24 hours. | [Auto-copy](/docs/auto-copy/#limits-and-exits) |
