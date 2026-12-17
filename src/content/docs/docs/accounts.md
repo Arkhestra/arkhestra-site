@@ -18,7 +18,7 @@ Apple sign-in is planned before mainnet. After that, you can add **email** or **
 You can see your active sessions in **Settings › Security** and sign out everywhere else.
 
 :::caution[Add a backup sign-in]
-If you lose access to your X account and have no backup, you cannot sign in on your own. You have to contact support.
+If you lose access to your X account and have no backup, you may not be able to sign in again.
 :::
 
 ## When you sign up
@@ -32,7 +32,7 @@ If you lose access to your X account and have no backup, you cannot sign in on y
 | | Arkhestra wallet | Connected wallet |
 | --- | --- | --- |
 | What it is | Made for you when you sign up | A wallet you already use |
-| In-app buys and sells | Signed for you within your budget, network fee covered | Your wallet asks you to confirm and pays its own network fee |
+| In-app buys and sells | Signed for you within your budget. On testnet, the network fee is covered on Robinhood Chain testnet and Solana devnet | Your wallet asks you to confirm and pays its own network fee |
 | Sends and claims | You confirm, you pay the network fee | You confirm, you pay the network fee |
 | Referral share | Counts | Does not count |
 
@@ -46,7 +46,7 @@ Arkhestra never asks for your seed phrase or private key.
 
 Every transaction needs a network fee, paid in the network's own token (for example ETH, BNB or SOL).
 
-- **Arkhestra wallet:** in-app buys and sells are covered (gas is sponsored on supported networks). You pay the fee for sends and [claims](/docs/earnings/).
+- **Arkhestra wallet:** on testnet, Arkhestra covers the network fee for auto-signed (one-tap) trades on Robinhood Chain testnet and Solana devnet. You pay the fee for other actions, such as sends and [claims](/docs/earnings/). On Solana you also pay a small deposit for each new token account.
 - **Connected wallet:** you pay the fee for everything.
 
 There is no separate step for the fee. It comes out of your balance when the transaction is sent. If you do not have enough, the app tells you before anything is sent.

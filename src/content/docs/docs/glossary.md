@@ -3,7 +3,7 @@ title: Glossary
 description: The terms used in these docs, A to Z.
 ---
 
-**Arkhestra wallet.** The wallet made for you when you sign up. In-app buys and sells with it can be auto-signed, and their network fee is covered. See [Sign in and wallets](/docs/accounts/).
+**Arkhestra wallet.** The wallet made for you when you sign up. In-app buys and sells with it can be auto-signed. On testnet, Arkhestra covers the network fee for auto-signed (one-tap) trades on Robinhood Chain testnet and Solana devnet. See [Sign in and wallets](/docs/accounts/).
 
 **Auto-copy.** A setting that copies a trader's new trades for you, inside your budget and limits. See [Auto-copy](/docs/auto-copy/).
 

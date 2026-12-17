@@ -24,7 +24,7 @@ Auto-copy repeats the trades of people whose tickets you hold, within limits you
 
 ## Stopping
 
-**Pause** stops new copies but keeps take-profit and stop-loss running. **Stop** takes effect at once, and you can undo it for 10 seconds. Auto-copy also turns off if you no longer hold the trader's ticket.
+**Pause** stops new copies but keeps take-profit and stop-loss running. **Stop** takes effect at once, and you can undo it for a few seconds. Auto-copy also turns off if you no longer hold the trader's ticket.
 
 ## What it cannot do
 

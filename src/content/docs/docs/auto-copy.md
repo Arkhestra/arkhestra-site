@@ -65,7 +65,7 @@ A copy starts as soon as the trader's trade is in a block and succeeded. It does
 The status card has **Pause**, **Edit** and **Stop**.
 
 - **Pause** stops new copies. Take-profit and stop-loss keep running.
-- **Stop** works at once. You can undo it for 10 seconds.
+- **Stop** works at once. You can undo it for a few seconds.
 - Auto-copy turns off by itself when you no longer hold the trader's ticket.
 
 Every auto-copied trade is marked and sends you a notification. The full history (copied, skipped, failed) is in **Settings › Auto-copy**.

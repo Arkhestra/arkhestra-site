@@ -21,7 +21,7 @@ You can read profiles, posts and ticket pages without signing in.
 
 Open **Wallet** and tap **Deposit**. Pick the network, then send funds to the address or scan the QR code. On testnet, ticket trading uses Robinhood Chain testnet.
 
-With your Arkhestra wallet, the network fee for in-app buys and sells is covered.
+With your Arkhestra wallet, Arkhestra covers the network fee for auto-signed (one-tap) trades on Robinhood Chain testnet and Solana devnet.
 
 ## 3. Get a ticket
 

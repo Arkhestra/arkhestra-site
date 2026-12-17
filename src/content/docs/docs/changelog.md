@@ -17,7 +17,7 @@ What is done on testnet so far. Nothing here is live on mainnet. Testnet tokens 
 - **Earnings and claims.** Claim referral earnings, holder rewards and launch fees in Wallet › Earnings.
 - **Copy trade.** Holders can copy a trader's trade from their profile and from notifications.
 - **Creator reviews** and **direct messages**.
-- **Network fees covered** for in-app buys and sells with the Arkhestra wallet.
+- **Network fees covered** for auto-signed (one-tap) trades with the Arkhestra wallet on Robinhood Chain testnet and Solana devnet.
 - **Token swaps** through Arkhestra's own swap contract, with the 0.50% fee.
 - **The social app.** Home feed, posts with images and trade cards, comments, reposts and quotes, Explore, token pages and rankings.
 

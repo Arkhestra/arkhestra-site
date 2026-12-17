@@ -33,7 +33,7 @@ Yes. Amounts move in steps of 0.01 ticket, from 0.01. See [Tickets](/docs/ticket
 
 ### What does a trade cost?
 
-A ticket trade pays a 7% fee: 4% to the creator and 3% to the platform. Token swaps pay 0.50%. You also pay a network fee, unless it is covered (gas is sponsored on supported networks). Rates can change, and testnet may still charge the earlier rates. See [Fees](/docs/fees/).
+A ticket trade pays a 7% fee: 4% to the creator and 3% to the platform. Token swaps pay 0.50%. You also pay a network fee, unless it is covered (auto-signed trades on Robinhood Chain testnet and Solana devnet). Rates can change, and testnet may still charge the earlier rates. See [Fees](/docs/fees/).
 
 ## Copy trading
 

@@ -32,8 +32,8 @@ A trade is refused ("Too small to trade") if its effective fee is more than 5% o
 
 Every trade also needs a network fee (gas).
 
-- With your **Arkhestra wallet**, in-app buys and sells are covered for you: gas is sponsored on supported networks.
-- Sends and [claims](/docs/earnings/) are not covered: you pay the network fee.
+- With your **Arkhestra wallet**, on testnet, Arkhestra covers the network fee for auto-signed (one-tap) trades on Robinhood Chain testnet and Solana devnet.
+- You pay the fee for other actions, such as sends and [claims](/docs/earnings/). On Solana you also pay a small deposit for each new token account.
 - A **connected wallet** pays its own network fee for everything.
 
 The panel shows an estimate before you confirm. See [Sign in and wallets](/docs/accounts/).

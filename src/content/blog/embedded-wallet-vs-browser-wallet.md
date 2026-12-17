@@ -24,9 +24,9 @@ If you prefer your own wallet, you can connect Rabby, MetaMask or WalletConnect 
 ## What changes between the two
 
 - **One-tap trading.** It works only with the Arkhestra wallet, up to a budget you confirm.
-- **Network fees.** On testnet, fees for in-app buys and sells with the Arkhestra wallet are covered. You pay for sends and claims. A connected wallet pays all of its own fees.
+- **Network fees.** On testnet, Arkhestra covers the network fee for one-tap trades on Robinhood Chain testnet and Solana devnet. You pay the fee for other actions. On Solana you also pay a small deposit for each new token account. A connected wallet pays all of its own fees.
 - **Confirmations.** Sends, claims and launches always need your approval.
 
 ## Keep your access
 
-Add email or Google as a backup sign-in. If you lose your X account and have no backup, you cannot sign in on your own and will need to contact support.
+Add email or Google as a backup sign-in. If you lose your X account and have no backup, you may not be able to sign in again.
