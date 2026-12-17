@@ -6,6 +6,7 @@ import '@fontsource/schibsted-grotesk/600.css';
 import '@fontsource/schibsted-grotesk/700.css';
 import '@fontsource/martian-mono/400.css';
 import '../styles/site.css';
+import Analytics from '../components/Analytics.astro';
 
 interface Props { title: string; description?: string; type?: 'website' | 'article' }
 const { title, description = 'Web3 social trading, tickets and launchpad.', type = 'website' } = Astro.props;
@@ -33,6 +34,7 @@ const image = new URL('/og.png', Astro.site).href;
 <meta name="twitter:site" content="@arkhestraapp">
 <meta name="twitter:image" content={image}>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<Analytics />
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -70,7 +72,7 @@ const image = new URL('/og.png', Astro.site).href;
       <div><h2>Social</h2><a href="https://x.com/arkhestraapp" rel="noopener">X (Twitter)</a></div>
     </div>
     <p class="disclaimer">Arkhestra is in development and runs on testnet. Testnet tokens have no value. Nothing on this site is financial advice or an offer to buy or sell any asset. Crypto assets are risky and you can lose money.</p>
-    <div class="fbase"><span>© 2026 Arkhestra</span><span>No cookies. No tracking.</span><a href="#top">Back to top ↑</a></div>
+    <div class="fbase"><span>© 2026 Arkhestra</span><span>No cookies.</span><a href="#top">Back to top ↑</a></div>
   </div>
 </footer>
 

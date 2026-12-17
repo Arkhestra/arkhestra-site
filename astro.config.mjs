@@ -28,6 +28,7 @@ export default defineConfig({
       social: [{ icon: 'x.com', label: 'X', href: 'https://x.com/arkhestraapp' }],
       // Dark only: no theme switch, theme forced to dark.
       components: {
+        Head: './src/components/Head.astro',
         ThemeProvider: './src/components/DarkTheme.astro',
         ThemeSelect: './src/components/Empty.astro',
         SocialIcons: './src/components/HeaderLinks.astro',

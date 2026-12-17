@@ -93,9 +93,9 @@ Claim them in **Wallet › Earnings**. Claims always ask you to confirm, and you
 
 ## Your data
 
-### Does this site track me?
+### Does this site use cookies or analytics?
 
-No. This site has no cookies, no analytics and no trackers. See [Privacy policy](/docs/privacy/).
+No cookies. It counts visits with Cloudflare Web Analytics, which does not use cookies. See [Privacy policy](/docs/privacy/).
 
 ### Are my trades public?
 

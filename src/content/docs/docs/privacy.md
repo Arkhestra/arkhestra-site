@@ -9,11 +9,7 @@ This page covers two things: this website, and the Arkhestra app.
 
 ## This website
 
-- **No cookies.**
-- **No analytics.**
-- **No trackers.**
-- All fonts and scripts are served from this site. Your browser does not contact other sites while you read it.
-- The company that hosts this site sees your IP address in its server logs, as any web host does.
+No cookies. We use Cloudflare Web Analytics to count visits. It shows us page views, referring sites, country, device type, browser, and page load times. It does not use cookies or localStorage, and Cloudflare states that it does not fingerprint visitors. Your browser loads a small script from static.cloudflareinsights.com and sends this data to Cloudflare, so Cloudflare sees your IP address. All fonts and all other scripts are served from this site. The company that hosts this site sees your IP address in its server logs, as any web host does.
 
 The contact form is not open yet. When it opens, this page will say what it stores.
 
