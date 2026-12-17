@@ -12,6 +12,8 @@ export const collections = {
       title: z.string(),
       description: z.string().optional(),
       date: z.coerce.date(),
+      // Tie-break for posts on the same date: lower comes first.
+      order: z.number().optional(),
     }),
   }),
 };
